@@ -1,0 +1,34 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Default reproduction outputs (retain bundled inputs and docs/figures/)
+/output/
+
+# Outputs from running individual scripts directly in the source folders
+/example/*.png
+/example/*.pdf
+/example/data/**/*.npz
+/example/data/**/*metadata.json
+/example/data/**/*.csv
+/practical/tabular/final/
+/practical/neural/*.npz
+/practical/neural/*.png
+/practical/neural/*.pdf
+/practical/neural/*metadata*.json
+/practical/language_model/results.npz
+/practical/language_model/metadata.json
+/practical/language_model/pilot_equilibria.json
+/practical/language_model/*.png
+/practical/language_model/*.pdf
+/practical/paper_figures/*.png
+/practical/paper_figures/*.pdf
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
