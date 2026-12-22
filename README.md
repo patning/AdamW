@@ -2,11 +2,11 @@
 
 # Residence and Escape in Stochastic AdamW
 
-Reproducible code for the paper **Residence and Escape in Stochastic AdamW** by **Bangjie Wang and Ning Ning**.
+Reproducible code for the paper **[Residence and Escape in Stochastic AdamW](https://arxiv.org/abs/2612.09576)** by **Bangjie Wang and Ning Ning**.
 
 How does stochastic sampling shape AdamW's long-run behavior? Our experiments explore residence near equilibria, escape, persistent parameter fluctuations, and sampling-dependent bias under weight decay.
 
-[Research highlights](#research-highlights) · [Quick start](#quick-start) · [Experiments](#experiments) · [Reproducibility](#reproducibility)
+[Research highlights](#research-highlights) · [Quick start](#quick-start) · [Experiments](#experiments) · [Reproducibility](#reproducibility) · [Citation](#citation)
 
 ## Research highlights
 
@@ -77,3 +77,19 @@ Seeds and numerical settings are specified in the scripts. Core dependencies are
 The [reproduction guide](docs/REPRODUCING.md) provides the complete output-to-code mapping, data sources, optional GPT-2 cache regeneration, and original validation results. Detailed protocols are available for the [illustrative simulations](example/README.txt) and [data-based experiments](practical/README.txt).
 
 For repository setup and later updates, see the [GitHub upload guide](docs/GITHUB_UPLOAD.md).
+
+## Citation
+
+To cite this draft, use the following BibTeX entry:
+
+```bibtex
+@misc{wang2026residenceescape,
+  title         = {Residence and Escape in Stochastic {AdamW}},
+  author        = {Wang, Bangjie and Ning, Ning},
+  year          = {2026},
+  eprint        = {2612.09576},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.09576}
+}
+```

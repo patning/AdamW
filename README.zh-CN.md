@@ -2,11 +2,11 @@
 
 # 随机 AdamW 的驻留与逃逸
 
-论文 **Residence and Escape in Stochastic AdamW** 的实验复现代码，作者为 **Bangjie Wang 和 Ning Ning**。
+论文 **[Residence and Escape in Stochastic AdamW](https://arxiv.org/abs/2612.09576)** 的实验复现代码，作者为 **Bangjie Wang 和 Ning Ning**。
 
 随机采样如何影响 AdamW 的长期行为？本仓库通过实验研究平衡点附近的驻留、逃逸、持续的参数波动，以及权重衰减下由采样方式引起的偏差。
 
-[研究亮点](#研究亮点) · [快速开始](#快速开始) · [实验概览](#实验概览) · [可复现性](#可复现性)
+[研究亮点](#研究亮点) · [快速开始](#快速开始) · [实验概览](#实验概览) · [可复现性](#可复现性) · [引用](#引用)
 
 ## 研究亮点
 
@@ -77,3 +77,19 @@ python run_all.py
 [实验复现指南](docs/REPRODUCING.zh-CN.md)提供完整的输出与源码对应关系、数据来源、可选的 GPT-2 缓存重建步骤，以及原始验证结果。详细实验方案见[示意模拟说明](example/README.txt)和[实际数据实验说明](practical/README.txt)。
 
 仓库初始化与后续更新步骤见 [GitHub 上传指南](docs/GITHUB_UPLOAD.md)。
+
+## 引用
+
+引用本草稿时，可使用以下 BibTeX 条目：
+
+```bibtex
+@misc{wang2026residenceescape,
+  title         = {Residence and Escape in Stochastic {AdamW}},
+  author        = {Wang, Bangjie and Ning, Ning},
+  year          = {2026},
+  eprint        = {2612.09576},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.09576}
+}
+```
