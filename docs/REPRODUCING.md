@@ -2,7 +2,22 @@
 
 # Reproducing the experiments
 
-The repository regenerates four main-text figures and the appendix's prescribed-outlier diagnostic from the manuscript `main_4.tex`. Follow the [quick start](../README.md#quick-start) to install the pinned dependencies, then run commands from the repository root.
+The repository regenerates four main-text figures and the appendix's prescribed-outlier diagnostic. Follow the [quick start](../README.md#quick-start) to install the pinned dependencies, then run commands from the repository root.
+
+Allow several hundred MB of working space. The original validation run took approximately two minutes; runtime depends on hardware.
+
+## Windows setup
+
+After cloning the repository and entering `AdamW`, run in PowerShell:
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python run_all.py
+```
+
+In Command Prompt, activate the environment with `.venv\Scripts\activate.bat`.
 
 ## Running and locating results
 

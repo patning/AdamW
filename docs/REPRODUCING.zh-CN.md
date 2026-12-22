@@ -2,7 +2,22 @@
 
 # 实验复现指南
 
-本仓库可重新生成论文 `main_4.tex` 的四幅正文图及附录中的指定异常批次诊断图。请先按照[快速开始](../README.zh-CN.md#快速开始)安装固定版本的依赖，再从仓库根目录执行以下命令。
+本仓库可重新生成论文的四幅正文图及附录中的指定异常批次诊断图。请先按照[快速开始](../README.zh-CN.md#快速开始)安装固定版本的依赖，再从仓库根目录执行以下命令。
+
+请预留数百 MB 的工作空间。原始验证运行耗时约两分钟，具体时间取决于硬件。
+
+## Windows 配置
+
+克隆仓库并进入 `AdamW` 目录后，在 PowerShell 中执行：
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python run_all.py
+```
+
+如果使用命令提示符，请改用 `.venv\Scripts\activate.bat` 激活环境。
 
 ## 运行实验与查看结果
 
