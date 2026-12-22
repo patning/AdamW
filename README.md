@@ -4,6 +4,20 @@
 
 Reproducible code for the paper **[Residence and Escape in Stochastic AdamW](https://arxiv.org/abs/2612.09576)** by **Bangjie Wang and Ning Ning**.
 
+## Contributions and significance
+
+The paper connects continuous-time equilibrium predictions to the long-run behavior of stochastic AdamW, tracking parameters and both moment estimates with bias correction. The analysis considers learning rates bounded by $\eta\to0$ and memory factors approaching one proportionally to the learning rate. Global equilibrium selection uses fixed, sufficiently small positive weight decay.
+
+- **Quantitative residence and convergence guarantees.** Under local gradient moments of order $2p$, with $1<p\le2$, the probability of leaving a locally asymptotically stable equilibrium's neighborhood after entry is bounded by $C(1+H)\eta^{p-1}$ over accumulated time $H\ge1$. This permits constant steps. Under additional global assumptions, the analysis establishes entry from zero-initialized moments; summable step powers and convergent memory rates yield high-probability convergence to the selected stable equilibrium.
+
+- **Sharp dependence on noise tails.** A quadratic example with heavy-tailed noise shows that the residence exponent $p-1$ cannot generally be improved under the finite-moment assumptions. With bounded local gradients, the exit bound improves to $C(1+H)e^{-c/\eta}$, permitting exponentially long residence after entry. Rare gradient fluctuations can disrupt the moment state even when the parameters remain nearby.
+
+- **Long residence can precede eventual escape.** A two-well construction exhibits almost-sure position nonconvergence and eventual entry into a lower-loss well at a fixed small positive step size. Its mean accumulated hitting time grows exponentially in the inverse step size. In this example, smaller steps prolong apparent stability while delaying later improvement.
+
+- **Sampling affects weight-decay bias.** The equilibrium analysis shows how gradient second moments influence the displacement caused by weight decay. Controlled experiments in regression, a small neural network, and frozen GPT-2 adaptation illustrate persistent parameter fluctuations, moment sensitivity to noise tails, and different equilibria under samplers with the same expected objective and gradient.
+
+These results motivate examining parameter and moment fluctuations alongside loss. A stable loss trace alone does not establish convergence, and the learning-rate schedule, noise tails, and sampling law each affect how long AdamW stays near an equilibrium and where it settles.
+
 ## Research highlights
 
 ### Residence and escape
