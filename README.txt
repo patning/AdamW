@@ -1,8 +1,9 @@
 REPRODUCIBLE FIGURE CODE FOR main_4.tex
 
-The GitHub-facing documentation is README.md (English) and README.zh-CN.md
-(Simplified Chinese), with language links at the top of each file. Both feature
-two selected illustrations and an experiment overview. Detailed reproduction
+The GitHub-facing documentation is README.md, with expandable English and
+Simplified Chinese sections on the same page. Each language features two
+selected illustrations and an experiment overview. README.zh-CN.md links to
+the combined page for existing bookmarks. Detailed reproduction
 guides: docs/REPRODUCING.md and docs/REPRODUCING.zh-CN.md.
 Upload instructions: docs/GITHUB_UPLOAD.md.
 

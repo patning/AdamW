@@ -1,8 +1,8 @@
-[English](REPRODUCING.md) | [**简体中文**](REPRODUCING.zh-CN.md) · [返回 README](../README.zh-CN.md)
+[English](REPRODUCING.md) | [**简体中文**](REPRODUCING.zh-CN.md) · [返回 README](../README.md#chinese)
 
 # 实验复现指南
 
-本仓库可重新生成论文的四幅正文图及附录中的指定异常批次诊断图。请先按照[快速开始](../README.zh-CN.md#快速开始)安装固定版本的依赖，再从仓库根目录执行以下命令。
+本仓库可重新生成论文的四幅正文图及附录中的指定异常批次诊断图。请先按照[快速开始](../README.md#快速开始)安装固定版本的依赖，再从仓库根目录执行以下命令。
 
 请预留数百 MB 的工作空间。原始验证运行耗时约两分钟，具体时间取决于硬件。
 
