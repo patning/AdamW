@@ -45,7 +45,7 @@ git push -u origin main
 
 For HTTPS authentication, use a configured credential manager or a personal access token when Git prompts for a password; GitHub account passwords are not accepted for Git operations. See [GitHub authentication instructions](https://docs.github.com/en/get-started/git-basics/about-remote-repositories). Enter credentials through the authentication prompt, rather than placing them in the remote URL.
 
-Refresh the repository page. Check that the English README appears, the 中文 link opens the Chinese version, and all four main-text figures display.
+Refresh the repository page. Check that the English README appears, the 中文 link opens the Chinese version, and both research-highlight images display.
 
 ### 4. Upload later changes
 
@@ -65,4 +65,4 @@ git push
 1. 仓库 [patning/AdamW](https://github.com/patning/AdamW) 已创建。如果上传自己的副本，请登录 GitHub 创建一个空仓库，并选择 Public（公开）或 Private（私有）。首次推送前，不要勾选自动创建 README、`.gitignore` 或许可证文件。
 2. 在本机终端执行上方第 2 步的命令，从 `/Users/patricianing/Desktop/AdamW-Stoc/reproducible_code` 初始化 Git 并提交。提交前查看待上传文件；默认输出目录和虚拟环境已由 `.gitignore` 排除。若在仓库内使用了其他输出目录，先将它加入 `.gitignore`。若 Git 要求作者信息，设置姓名和提交邮箱后重新提交。
 3. 上方第 3 步的命令已使用 `patning/AdamW` 的仓库地址；上传自己的副本时，请改用自己的仓库地址。使用凭据管理器或个人访问令牌完成 HTTPS 身份验证，不能使用 GitHub 登录密码进行 Git 推送。请在身份验证提示中输入凭据，不要将其写入远程仓库地址。
-4. 刷新 GitHub 仓库页面，确认首页 README、中英文切换链接及四幅正文图片均正常显示。后续修改使用第 4 步的命令提交并推送即可。
+4. 刷新 GitHub 仓库页面，确认首页 README、中英文切换链接及两幅研究亮点插图均正常显示。后续修改使用第 4 步的命令提交并推送即可。

@@ -1,16 +1,18 @@
 REPRODUCIBLE FIGURE CODE FOR main_4.tex
 
 The GitHub-facing documentation is README.md (English) and README.zh-CN.md
-(Simplified Chinese), with language links at the top of each file. Both include
-the four main-text figure previews. Upload instructions: docs/GITHUB_UPLOAD.md.
+(Simplified Chinese), with language links at the top of each file. Both feature
+two selected illustrations and an experiment overview. Detailed reproduction
+guides: docs/REPRODUCING.md and docs/REPRODUCING.zh-CN.md.
+Upload instructions: docs/GITHUB_UPLOAD.md.
 
 Scope
 -----
 This compact package regenerates the five figures listed below. The two older
 figures double_well_selection.pdf and double_well_residence.pdf are excluded
 at the author's request. Four manuscript figure previews are included in
-docs/figures/ for the READMEs. No manuscript, prior optimizer arrays, pilot
-experiments, pretrained weights, or build logs are distributed here.
+docs/figures/, with two displayed in the READMEs. No manuscript, prior optimizer
+arrays, pilot experiments, pretrained weights, or build logs are distributed here.
 
 Run (Python 3.12)
 -----------------
